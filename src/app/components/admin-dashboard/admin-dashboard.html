@@ -1,0 +1,139 @@
+<div class="wrapper">
+
+    <!-- Sidebar -->
+
+    <div class="sidebar">
+
+        <h3 class="logo">
+            🚌 School Bus
+        </h3>
+
+        <a routerLink="/admin">
+            <i class="bi bi-speedometer2"></i> Dashboard
+        </a>
+
+        <a routerLink="/bus-management">
+            <i class="bi bi-bus-front"></i> Bus Management
+        </a>
+
+        <a routerLink="/driver-management">
+            <i class="bi bi-person-badge"></i> Driver Management
+        </a>
+
+        <a routerLink="/parent-management">
+            <i class="bi bi-people"></i> Parent Management
+        </a>
+
+        <a routerLink="/student-management">
+            <i class="bi bi-mortarboard"></i> Student Management
+        </a>
+
+        <a routerLink="/route-management">
+            <i class="bi bi-signpost"></i> Route Management
+        </a>
+
+        <a routerLink="/admin-live-map">
+            <i class="bi bi-geo-alt"></i> Live Tracking
+        </a>
+
+        <a (click)="logout()">
+            <i class="bi bi-box-arrow-right"></i> Logout
+        </a>
+
+    </div>
+
+    <!-- Main -->
+
+    <div class="main">
+
+        <!-- Top Navbar -->
+
+        <div class="topbar shadow-sm">
+
+            <div>
+
+                <h4>Welcome, {{adminName}}</h4>
+
+                <small>{{currentDate}}</small>
+
+            </div>
+
+            <div class="top-right">
+
+                <i class="bi bi-bell-fill fs-4 me-4"></i>
+
+                <div>
+
+                    <strong>{{currentTime}}</strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Cards -->
+
+        <div class="row mt-4">
+
+            <div class="col-md-3">
+
+                <div class="card dashboard-card bg-primary">
+
+                    <i class="bi bi-bus-front display-3"></i>
+
+                    <h5>Total Buses</h5>
+
+                    <h2>{{totalBuses}}</h2>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <div class="card dashboard-card bg-success">
+
+                    <i class="bi bi-person-badge display-3"></i>
+
+                    <h5>Total Drivers</h5>
+
+                    <h2>{{totalDrivers}}</h2>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <div class="card dashboard-card bg-warning">
+
+                    <i class="bi bi-people display-3"></i>
+
+                    <h5>Total Parents</h5>
+
+                    <h2>{{totalParents}}</h2>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <div class="card dashboard-card bg-danger">
+
+                    <i class="bi bi-mortarboard display-3"></i>
+
+                    <h5>Total Students</h5>
+
+                    <h2>{{totalStudents}}</h2>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

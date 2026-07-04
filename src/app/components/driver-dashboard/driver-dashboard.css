@@ -1,0 +1,23 @@
+.container{
+
+    max-width:900px;
+
+}
+
+.card{
+
+    border-radius:15px;
+
+}
+
+.card-header{
+
+    font-size:22px;
+
+}
+
+button{
+
+    width:150px;
+
+}

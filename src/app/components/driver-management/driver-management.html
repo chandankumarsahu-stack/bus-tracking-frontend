@@ -1,0 +1,151 @@
+<div class="container mt-4">
+
+<div class="card shadow">
+
+<div class="card-header bg-success text-white">
+
+<h3>Driver Management</h3>
+
+</div>
+
+<div class="card-body">
+
+<div class="row g-2">
+
+<div class="col-md-2">
+
+<input
+class="form-control"
+placeholder="Driver Name"
+[(ngModel)]="driver.driverName">
+
+</div>
+
+<div class="col-md-2">
+
+<input
+class="form-control"
+placeholder="Phone"
+[(ngModel)]="driver.phone">
+
+</div>
+
+<div class="col-md-2">
+
+<input
+class="form-control"
+placeholder="License"
+[(ngModel)]="driver.licenseNumber">
+
+</div>
+
+<div class="col-md-3">
+
+<input
+class="form-control"
+placeholder="Address"
+[(ngModel)]="driver.address">
+
+</div>
+
+<div class="col-md-2">
+
+<select
+class="form-select"
+[(ngModel)]="driver.status">
+
+<option>ACTIVE</option>
+
+<option>INACTIVE</option>
+
+</select>
+
+</div>
+
+<div class="col-md-1">
+
+<button
+class="btn btn-success w-100"
+(click)="save()">
+
+{{editMode?'Update':'Add'}}
+
+</button>
+
+</div>
+
+</div>
+
+<hr>
+
+<table class="table table-bordered table-hover">
+
+<thead class="table-dark">
+
+<tr>
+
+<th>ID</th>
+
+<th>Name</th>
+
+<th>Phone</th>
+
+<th>License</th>
+
+<th>Address</th>
+
+<th>Status</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr *ngFor="let d of drivers">
+
+<td>{{d.id}}</td>
+
+<td>{{d.driverName}}</td>
+
+<td>{{d.phone}}</td>
+
+<td>{{d.licenseNumber}}</td>
+
+<td>{{d.address}}</td>
+
+<td>{{d.status}}</td>
+
+<td>
+
+<button
+class="btn btn-warning btn-sm me-2"
+(click)="edit(d)">
+
+Edit
+
+</button>
+
+<button
+class="btn btn-danger btn-sm"
+(click)="delete(d.id)">
+
+Delete
+
+</button>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
